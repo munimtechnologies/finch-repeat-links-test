@@ -1,0 +1,44 @@
+Run log of job finch-repeat-links-v1 on the Inspiron with MV2's own runner (not the sealed
+MV2-Compete container). Copied from the job's log.txt; the job folder path is shortened to <job>.
+The full calibration line is in repeat_links_results.json ("calibration").
+
+== 11:36:11Z python gate_rl.py <job>/out
+PREREG-REPEAT-LINKS.md local 90571c29f3078e48a123f8e7285c3a33 remote 90571c29f3078e48a123f8e7285c3a33 same
+repeat_links.py local 31b79d3b4dcdff0024d8738a8ed971e6 remote 31b79d3b4dcdff0024d8738a8ed971e6 same
+test_repeat_links.py local f45da0dec8746cc320c2082a40914c0f remote f45da0dec8746cc320c2082a40914c0f same
+gate_rl.py local f7e6b9425f979825b062b04393e2bccc remote f7e6b9425f979825b062b04393e2bccc same
+plan and code are public and identical
+== rc 0
+== 11:36:16Z python -m unittest -v test_repeat_links
+test_bh ... ok
+test_compress ... ok
+test_link_world_detected ... ok
+test_natural_key ... ok
+test_nearest ... ok
+test_pairs ... ok
+test_paper_null_support ... ok
+test_parse_csv ... ok
+test_sim_counts_support ... ok
+test_spearman ... ok
+test_time_local_null_occurrence ... ok
+test_time_local_null_stays_local ... ok
+test_z_p ... ok
+Ran 13 tests in 4.762s
+OK
+== rc 0
+== 11:37:03Z python repeat_links.py selftest
+selftest C0: tested 23, step1 0, LP 0, LT 0
+selftest CL: tested 23, step1 6, LP 6, LT 6
+== rc 0
+== 11:37:17Z python repeat_links.py run --out-dir <job>/out --seed 20261128
+calibration (see repeat_links_results.json)
+grade {"grade": "UNCALIBRATED_LINKS_SURVIVE_LOCAL_STATE", "grade_distant": "UNCALIBRATED_DISTANT_LINKS_SURVIVE", "calibrated": false, "outcomes": {"Q1": true, "Q2": false, "Q3": true, "Q4": true, "Q5": false, "Q6": true, "Q7": true}, "brier": {"Q1": 0.009999999999999995, "Q2": 0.36, "Q3": 0.0625, "Q4": 0.25, "Q5": 0.04000000000000001, "Q6": 0.42250000000000004, "Q7": 0.022500000000000006}, "brier_mean": 0.1667857142857143}
+== rc 0
+
+Environment (from the job's env.txt): started 2026-11-28T11:36:07Z, finished 2026-11-28T13:32:12Z;
+Linux 7.0.0-44-generic; python 3.12.16, numpy 2.1.3, scipy 1.14.1.
+sha256 of the job files:
+0f39cffffcbe318ac607ce99ccab5d21c55c2395906d6c8ef089576856e2654b  repeat_links.py
+5d0c3550e2c34eaf5b90a5e313bb23ca4fa7cee16f9c3ffb3c5dc737b1344afb  test_repeat_links.py
+5dbeb6af4d0fcd49c36c92ae40e62d43ac1fd3772d9d2941d7d7c78363d39df1  PREREG-REPEAT-LINKS.md
+cbb783b732b0290473c1d370dcc8178be192ffd981cd718a64f06d2f142bf740  gate_rl.py
