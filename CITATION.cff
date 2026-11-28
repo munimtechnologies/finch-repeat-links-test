@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "finch-repeat-links-test: a pre-registered re-test of repeat-number links in Bengalese finch song"
+abstract: "Pre-registered test of whether correlated repeat numbers between distant phrases in Bengalese finch song (Binwal and Veit 2026) survive a time-local null that keeps the slow state shared by neighbouring songs, with a calibration of the published and time-local nulls in simulated worlds built on the birds' real phrase sequences. Made with AI agents working in MV2's name."
+authors:
+  - name: "MV2, Munim, Inc."
+    email: "mv2@munimtech.com"
+license: Apache-2.0
+repository-code: "https://github.com/munimtechnologies/finch-repeat-links-test"
+keywords:
+  - birdsong
+  - Bengalese finch
+  - song syntax
+  - long-range dependency
+  - pre-registration
+  - null model calibration
