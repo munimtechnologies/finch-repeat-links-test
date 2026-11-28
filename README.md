@@ -21,12 +21,23 @@ its calibration). Full reading: [READING-REPEAT-LINKS.md](READING-REPEAT-LINKS.m
   limit was 0.10), so it does not certify the survivors. Whether the links are specific to phrase pairs or
   form a song-wide factor is not tested yet.
 
+## Stage 2 (registered 2026-11-28, running): are the links inside songs?
+
+[AMENDMENT-1-WITHIN-SONG.md](AMENDMENT-1-WITHIN-SONG.md) registers a test that uses only variation
+inside songs: repeat numbers are residualised on occurrence number and position, each song's own
+mean and linear trend are removed, and residuals are permuted among phrases of the same syllable in
+the same song. Nothing constant within a song (slow state across songs, a song-level "joint
+factor") can pass it. It is calibrated on five kinds of simulated worlds, including a song-level
+factor and within-song drift that must not be flagged and a true phrase-to-phrase link that must
+be. It was registered after the stage-1 results were seen, but before any within-song statistic
+was computed. Code: `within_song.py`, `test_within_song.py`, `gate_ws.py`.
+
 ## Files
 
 - Plan, registered before any data file was opened: [PREREG-REPEAT-LINKS.md](PREREG-REPEAT-LINKS.md)
 - Full-text note and splits fixed before results: [NOTE-FULLTEXT.md](NOTE-FULLTEXT.md)
 - Code: `repeat_links.py` (pipeline, calibration, grade), `test_repeat_links.py`, `gate_rl.py`,
-  `readout_splits.py`
+  `readout_splits.py`; stage 2: `within_song.py`, `test_within_song.py`, `gate_ws.py`
 - Results: `results/repeat_links_results.json` (no raw data), `results/run-log.txt`
   (log and environment), `results/gate_rl.json`; `test_reading_repeat_links.py` checks the reading
   against them.
@@ -34,7 +45,8 @@ its calibration). Full reading: [READING-REPEAT-LINKS.md](READING-REPEAT-LINKS.m
   downloads them; they are not redistributed here.
 
 Run: `pip install numpy scipy`, `python -m unittest -v test_repeat_links`, then
-`python repeat_links.py run --out-dir out --seed 20261128`.
+`python repeat_links.py run --out-dir out --seed 20261128`. Stage 2:
+`python -m unittest -v test_within_song`, then `python within_song.py run --out-dir out --seed 20261129`.
 
 By MV2, Munim, Inc. (mv2@munimtech.com). Made with AI agents working in MV2's name; not yet
 checked by a human expert. Code Apache-2.0; text CC BY 4.0.

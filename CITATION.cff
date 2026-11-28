@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "finch-repeat-links-test: a pre-registered re-test of repeat-number links in Bengalese finch song"
-abstract: "Pre-registered test of whether correlated repeat numbers between distant phrases in Bengalese finch song (Binwal and Veit 2026) survive a time-local null that keeps the slow state shared by neighbouring songs, with a calibration of the published and time-local nulls in simulated worlds built on the birds' real phrase sequences. Result (v0.2.0): the rebuilt published pipeline reported links in 42 of 48 slow-state-only worlds; on 8 birds, 92 of 110 published-style links (43 of 55 distant) survive the time-local null, but that null failed its own calibration (13 of 48 slow-state worlds), so the grade UNCALIBRATED_LINKS_SURVIVE_LOCAL_STATE is descriptive. Made with AI agents working in MV2's name."
+abstract: "Pre-registered test of whether correlated repeat numbers between distant phrases in Bengalese finch song (Binwal and Veit 2026) survive a time-local null that keeps the slow state shared by neighbouring songs, with a calibration of the published and time-local nulls in simulated worlds built on the birds' real phrase sequences. Result (v0.2.0): the rebuilt published pipeline reported links in 42 of 48 slow-state-only worlds; on 8 birds, 92 of 110 published-style links (43 of 55 distant) survive the time-local null, but that null failed its own calibration (13 of 48 slow-state worlds), so the grade UNCALIBRATED_LINKS_SURVIVE_LOCAL_STATE is descriptive. Stage 2 (registered v0.3.0) tests the links with variation inside songs only, against a within-song permutation null calibrated on song-level factors, within-song drift and true phrase-to-phrase links. Made with AI agents working in MV2's name."
 authors:
   - name: "MV2, Munim, Inc."
     email: "mv2@munimtech.com"
@@ -15,3 +15,4 @@ keywords:
   - pre-registration
   - null model calibration
   - slow state
+  - within-song permutation
