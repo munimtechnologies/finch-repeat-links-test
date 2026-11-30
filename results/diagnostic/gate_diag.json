@@ -1,0 +1,11 @@
+{
+ "gate": [
+  "repeat_links.py remote 0f39cffffcbe318ac607ce99ccab5d21c55c2395906d6c8ef089576856e2654b pinned 0f39cffffcbe318ac607ce99ccab5d21c55c2395906d6c8ef089576856e2654b same",
+  "within_song.py remote 0cf7a58ca5ae992a1aac8125289fb692c17589b0ea217b960c2ec94c78a127be pinned 0cf7a58ca5ae992a1aac8125289fb692c17589b0ea217b960c2ec94c78a127be same",
+  "DIAGNOSTIC-WS.md local c7269f0654a5397835f1f1ccf4942b709d7b7ea3c623030cfad44d6133a1a730 remote c7269f0654a5397835f1f1ccf4942b709d7b7ea3c623030cfad44d6133a1a730 same",
+  "diag_ws.py local c36f0013afbb0eaf79f0806d6f437a69fee76a7b8c74127b6b7ef0ed84a6bab6 remote c36f0013afbb0eaf79f0806d6f437a69fee76a7b8c74127b6b7ef0ed84a6bab6 same",
+  "test_diag_ws.py local f435c3364cc8b9f770afb85ec21686912c4df6b5e35d4a47d136b534aa82be95 remote f435c3364cc8b9f770afb85ec21686912c4df6b5e35d4a47d136b534aa82be95 same",
+  "gate_diag.py local 18a47f6c537a2e28fe70dbe20c2dbf216d9eced595ccbee0f4927b9c460ee7ae remote 18a47f6c537a2e28fe70dbe20c2dbf216d9eced595ccbee0f4927b9c460ee7ae same"
+ ],
+ "utc": "2026-11-29T05:17:36Z"
+}
